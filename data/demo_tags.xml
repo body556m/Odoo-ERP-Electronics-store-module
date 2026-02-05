@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        
+        <record id="tag_best_seller" model="electronics.product.tag">
+            <field name="name">Best Seller</field>
+        </record>
+        
+        <record id="tag_new_arrival" model="electronics.product.tag">
+            <field name="name">New Arrival</field>
+        </record>
+        
+        <record id="tag_discounted" model="electronics.product.tag">
+            <field name="name">Discounted</field>
+        </record>
+        
+        <record id="tag_premium" model="electronics.product.tag">
+            <field name="name">Premium</field>
+        </record>
+        
+        <record id="tag_budget_friendly" model="electronics.product.tag">
+            <field name="name">Budget-Friendly</field>
+        </record>
+        
+        <record id="tag_trending" model="electronics.product.tag">
+            <field name="name">Trending</field>
+        </record>
+        
+        <record id="tag_limited_edition" model="electronics.product.tag">
+            <field name="name">Limited Edition</field>
+        </record>
+        
+        <record id="tag_eco_friendly" model="electronics.product.tag">
+            <field name="name">Eco-Friendly</field>
+        </record>
+        
+        <record id="tag_professional" model="electronics.product.tag">
+            <field name="name">Professional</field>
+        </record>
+        
+        <record id="tag_gaming" model="electronics.product.tag">
+            <field name="name">Gaming</field>
+        </record>
+        
+        <record id="tag_portable" model="electronics.product.tag">
+            <field name="name">Portable</field>
+        </record>
+        
+        <record id="tag_smart_home" model="electronics.product.tag">
+            <field name="name">Smart Home</field>
+        </record>
+        
+        <record id="tag_clearance" model="electronics.product.tag">
+            <field name="name">Clearance</field>
+        </record>
+        
+        <record id="tag_refurbished" model="electronics.product.tag">
+            <field name="name">Refurbished</field>
+        </record>
+        
+        <record id="tag_exclusive" model="electronics.product.tag">
+            <field name="name">Exclusive</field>
+        </record>
+        
+    </data>
+</odoo>

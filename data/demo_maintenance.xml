@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        
+        <!-- Maintenance Request 1 -->
+        <record id="maintenance_request_1" model="electronics.maintenance">
+            <field name="name">Screen Replacement - Smartphone</field>
+            <field name="product_id" ref="product_demo_1"/>
+            <field name="description">Customer reported cracked screen, needs replacement</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=15)).strftime('%Y-%m-%d')"/>
+            <field name="state">done</field>
+        </record>
+        
+        <!-- Maintenance Request 2 -->
+        <record id="maintenance_request_2" model="electronics.maintenance">
+            <field name="name">Battery Issue - Laptop</field>
+            <field name="product_id" ref="product_demo_2"/>
+            <field name="description">Battery not holding charge, diagnostic needed</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=10)).strftime('%Y-%m-%d')"/>
+            <field name="state">in_progress</field>
+        </record>
+        
+        <!-- Maintenance Request 3 -->
+        <record id="maintenance_request_3" model="electronics.maintenance">
+            <field name="name">Software Update - Smart TV</field>
+            <field name="product_id" ref="product_demo_3"/>
+            <field name="description">Firmware update required for smart features</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=5)).strftime('%Y-%m-%d')"/>
+            <field name="state">new</field>
+        </record>
+        
+        <!-- Maintenance Request 4 -->
+        <record id="maintenance_request_4" model="electronics.maintenance">
+            <field name="name">Headphone Jack Repair</field>
+            <field name="product_id" ref="product_demo_4"/>
+            <field name="description">Audio jack not working properly</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=20)).strftime('%Y-%m-%d')"/>
+            <field name="state">done</field>
+        </record>
+        
+        <!-- Maintenance Request 5 -->
+        <record id="maintenance_request_5" model="electronics.maintenance">
+            <field name="name">Camera Lens Focus Issue</field>
+            <field name="product_id" ref="product_demo_5"/>
+            <field name="description">Camera won't focus, possible lens replacement needed</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=3)).strftime('%Y-%m-%d')"/>
+            <field name="state">in_progress</field>
+        </record>
+        
+        <!-- Maintenance Request 6 -->
+        <record id="maintenance_request_6" model="electronics.maintenance">
+            <field name="name">Keyboard Keys Stuck</field>
+            <field name="product_id" ref="product_demo_6"/>
+            <field name="description">Several keyboard keys are sticky and need cleaning/replacement</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=2)).strftime('%Y-%m-%d')"/>
+            <field name="state">new</field>
+        </record>
+        
+        <!-- Maintenance Request 7 -->
+        <record id="maintenance_request_7" model="electronics.maintenance">
+            <field name="name">WiFi Connectivity Problem</field>
+            <field name="product_id" ref="product_demo_7"/>
+            <field name="description">Device keeps disconnecting from WiFi networks</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=1)).strftime('%Y-%m-%d')"/>
+            <field name="state">new</field>
+        </record>
+        
+        <!-- Maintenance Request 8 -->
+        <record id="maintenance_request_8" model="electronics.maintenance">
+            <field name="name">Power Button Broken</field>
+            <field name="product_id" ref="product_demo_8"/>
+            <field name="description">Power button not responding, needs replacement</field>
+            <field name="date" eval="(DateTime.now() - timedelta(days=7)).strftime('%Y-%m-%d')"/>
+            <field name="state">cancelled</field>
+        </record>
+        
+    </data>
+</odoo>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        
+        <!-- Service Order 1 -->
+        <record id="service_order_1" model="electro.service.order">
+            <field name="name">SO/2024/0001</field>
+            <field name="customer_id" ref="base.res_partner_1"/>
+            <field name="product_name">Samsung Galaxy S23 Ultra</field>
+            <field name="description">Screen cracked, needs replacement. Customer also mentioned battery draining fast.</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=12)).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() - timedelta(days=5)).strftime('%Y-%m-%d')"/>
+            <field name="state">finished</field>
+        </record>
+        
+        <!-- Service Order 2 -->
+        <record id="service_order_2" model="electro.service.order">
+            <field name="name">SO/2024/0002</field>
+            <field name="customer_id" ref="base.res_partner_2"/>
+            <field name="product_name">MacBook Pro 14" M2</field>
+            <field name="description">Keyboard not responding, possible liquid damage.</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=7)).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() + timedelta(days=3)).strftime('%Y-%m-%d')"/>
+            <field name="state">in_progress</field>
+        </record>
+        
+        <!-- Service Order 3 -->
+        <record id="service_order_3" model="electro.service.order">
+            <field name="name">SO/2024/0003</field>
+            <field name="customer_id" ref="base.res_partner_3"/>
+            <field name="product_name">Sony WH-1000XM5 Headphones</field>
+            <field name="description">No sound from left ear cup, warranty repair.</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=2)).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() + timedelta(days=5)).strftime('%Y-%m-%d')"/>
+            <field name="state">new</field>
+        </record>
+        
+        <!-- Service Order 4 -->
+        <record id="service_order_4" model="electro.service.order">
+            <field name="name">SO/2024/0004</field>
+            <field name="customer_id" ref="base.res_partner_4"/>
+            <field name="product_name">LG OLED TV 65"</field>
+            <field name="description">Screen showing vertical lines, panel inspection needed.</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=20)).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() - timedelta(days=15)).strftime('%Y-%m-%d')"/>
+            <field name="state">finished</field>
+        </record>
+        
+        <!-- Service Order 5 -->
+        <record id="service_order_5" model="electro.service.order">
+            <field name="name">SO/2024/0005</field>
+            <field name="customer_id" ref="base.res_partner_10"/>
+            <field name="product_name">Canon EOS R6 Camera</field>
+            <field name="description">Autofocus not working, lens system check required.</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=4)).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() + timedelta(days=7)).strftime('%Y-%m-%d')"/>
+            <field name="state">in_progress</field>
+        </record>
+        
+        <!-- Service Order 6 -->
+        <record id="service_order_6" model="electro.service.order">
+            <field name="name">SO/2024/0006</field>
+            <field name="customer_id" ref="base.res_partner_12"/>
+            <field name="product_name">Dell XPS 15 Laptop</field>
+            <field name="description">Overheating issue, thermal paste replacement needed.</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=1)).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() + timedelta(days=2)).strftime('%Y-%m-%d')"/>
+            <field name="state">new</field>
+        </record>
+        
+        <!-- Service Order 7 -->
+        <record id="service_order_7" model="electro.service.order">
+            <field name="name">SO/2024/0007</field>
+            <field name="customer_id" ref="base.res_partner_18"/>
+            <field name="product_name">iPhone 15 Pro Max</field>
+            <field name="description">Charging port not working, cable connection loose.</field>
+            <field name="start_date" eval="(DateTime.now() - timedelta(days=30)).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() - timedelta(days=28)).strftime('%Y-%m-%d')"/>
+            <field name="state">finished</field>
+        </record>
+        
+        <!-- Service Order 8 -->
+        <record id="service_order_8" model="electro.service.order">
+            <field name="name">SO/2024/0008</field>
+            <field name="customer_id" ref="base.res_partner_1"/>
+            <field name="product_name">Bose QuietComfort Earbuds</field>
+            <field name="description">Right earbud lost, customer wants replacement pairing.</field>
+            <field name="start_date" eval="(DateTime.now()).strftime('%Y-%m-%d')"/>
+            <field name="finish_date" eval="(DateTime.now() + timedelta(days=10)).strftime('%Y-%m-%d')"/>
+            <field name="state">new</field>
+        </record>
+        
+    </data>
+</odoo>

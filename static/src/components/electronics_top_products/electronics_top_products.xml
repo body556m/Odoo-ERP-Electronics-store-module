@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="electro_store.ElectronicsTopProducts" owl="1">
+        <div class="o_electronics_top_products p-4">
+            <h2 class="mb-4">Top 5 Most Expensive Products</h2>
+            <div class="list-group">
+                <t t-foreach="state.products" t-as="product" t-key="product.id">
+                    <div class="list-group-item d-flex justify-content-between align-items-center">
+                        <span t-esc="product.name" class="fw-bold"/>
+                        <span class="badge bg-primary rounded-pill">
+                            <t t-esc="product.list_price"/>
+                        </span>
+                    </div>
+                </t>
+            </div>
+            <div t-if="state.products.length === 0" class="alert alert-info mt-3">
+                No products found.
+            </div>
+        </div>
+    </t>
+</templates>

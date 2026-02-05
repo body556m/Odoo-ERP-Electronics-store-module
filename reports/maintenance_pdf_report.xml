@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="maintenance_pdf_report" model="ir.actions.report">
+        <field name="name">Maintenance Request</field>
+        <field name="model">electronics.maintenance</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">electro_store.maintenance_pdf_template</field>
+        <field name="report_file">electro_store.maintenance_pdf_template</field>
+        <field name="paperformat_id" ref="base.paperformat_euro"/>
+    </record>
+
+    <template id="maintenance_pdf_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="maintenance">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2 class="text-primary">Maintenance Request - <span t-field="maintenance.name"/></h2>
+                        <hr/>
+                        
+                        <div class="row mt-4">
+                            <div class="col-6">
+                                <table class="table table-sm">
+                                    <tr>
+                                        <th width="40%">Request Number:</th>
+                                        <td><strong><span t-field="maintenance.name"/></strong></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Product:</th>
+                                        <td><span t-field="maintenance.product_id"/></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Request Date:</th>
+                                        <td><span t-field="maintenance.request_date"/></td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="col-6">
+                                <table class="table table-sm">
+                                    <tr>
+                                        <th width="40%">Status:</th>
+                                        <td>
+                                            <span t-if="maintenance.state == 'new'" class="badge badge-info">New</span>
+                                            <span t-if="maintenance.state == 'in_progress'" class="badge badge-warning">In Progress</span>
+                                            <span t-if="maintenance.state == 'done'" class="badge badge-success">Done</span>
+                                            <span t-if="maintenance.state == 'cancelled'" class="badge badge-danger">Cancelled</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <th>Action Needed:</th>
+                                        <td><span t-field="maintenance.action_needed"/></td>
+                                    </tr>
+                                    <tr t-if="maintenance.completion_date">
+                                        <th>Completion Date:</th>
+                                        <td><span t-field="maintenance.completion_date"/></td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="row mt-3" t-if="maintenance.description">
+                            <div class="col-12">
+                                <h5>Description</h5>
+                                <p><span t-field="maintenance.description"/></p>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

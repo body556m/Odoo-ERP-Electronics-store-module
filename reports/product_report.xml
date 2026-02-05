@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Product Excel Report for Print Menu -->
+    <record id="product_template_print_excel" model="ir.actions.server">
+        <field name="name">Product Excel Report</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">form</field>
+        <field name="binding_type">report</field>
+        <field name="state">code</field>
+        <field name="code">
+if records:
+    action = {
+        'type': 'ir.actions.act_url',
+        'url': '/electro_store/excel/products/%s' % (records.ids),
+        'target': 'new',
+    }
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="tag_pdf_report" model="ir.actions.report">
+        <field name="name">Tag Details</field>
+        <field name="model">electronics.product.tag</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">electro_store.tag_pdf_template</field>
+        <field name="report_file">electro_store.tag_pdf_template</field>
+        <field name="paperformat_id" ref="base.paperformat_euro"/>
+    </record>
+
+    <template id="tag_pdf_template">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="tag">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2 class="text-primary">Product Tag Information</h2>
+                        <hr/>
+                        
+                        <div class="row mt-4">
+                            <div class="col-12">
+                                <table class="table table-bordered">
+                                    <tr>
+                                        <th width="30%">Tag Name:</th>
+                                        <td><strong><span t-field="tag.name"/></strong></td>
+                                    </tr>
+                                    <tr>
+                                        <th>Number of Products:</th>
+                                        <td><span t-field="tag.product_count"/></td>
+                                    </tr>
+                                    <tr t-if="tag.product_names">
+                                        <th>Products:</th>
+                                        <td><span t-field="tag.product_names"/></td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="row mt-4" t-if="tag.product_ids">
+                            <div class="col-12">
+                                <h5>Tagged Products</h5>
+                                <table class="table table-sm table-striped">
+                                    <thead>
+                                        <tr>
+                                            <th>Product Name</th>
+                                            <th>Brand</th>
+                                            <th>Price</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <t t-foreach="tag.product_ids" t-as="product">
+                                            <tr>
+                                                <td><span t-field="product.name"/></td>
+                                                <td><span t-field="product.brand_id"/></td>
+                                                <td><span t-field="product.list_price"/></td>
+                                            </tr>
+                                        </t>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

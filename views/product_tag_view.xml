@@ -1,0 +1,59 @@
+<odoo>
+    <record id="electronics_product_tag_form" model="ir.ui.view">
+        <field name="name">electronics product tag form</field>
+        <field name="model">electronics.product.tag</field>
+        <field name="arch" type="xml">
+            <form string="Product Tag">
+                <header>
+                    <button name="%(electro_store.tag_pdf_report)d" string="Print PDF" type="action" class="btn-primary"/>
+                </header>
+                <sheet>
+                    <div name="button_box" class="oe_button_box">
+                        <button name="action_view_products"
+                                type="object"
+                                class="oe_stat_button"
+                                icon="fa-cubes">
+                            <field name="product_count" widget="statinfo" string="Products"/>
+                        </button>
+                    </div>
+                    <group>
+                        <field name="name"/>
+                        <field name="product_names"/>
+                    </group>
+                    <notebook>
+                        <page string="Related Products">
+                            <field name="product_ids">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="list_price"/>
+                                    <field name="qty_available"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="electronics_product_tag_tree" model="ir.ui.view">
+        <field name="name">electronics product tag tree</field>
+        <field name="model">electronics.product.tag</field>
+        <field name="arch" type="xml">
+            <tree string="Product Tags">
+                <header>
+                    <button name="%(electro_store.tag_pdf_report)d" string="Print PDF" type="action" class="btn-primary"/>
+                </header>
+                <field name="name"/>
+                <field name="product_count"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_electronics_product_tag" model="ir.actions.act_window">
+        <field name="name">Product Tags List</field>
+        <field name="res_model">electronics.product.tag</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+</odoo>

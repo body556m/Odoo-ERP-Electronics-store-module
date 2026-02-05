@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="electro_store.ElectroStatistics" owl="1">
+        <div class="o_electro_statistics p-3">
+            <h1>Electro Store Statistics</h1>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Quick Stats</h5>
+                            <p class="card-text">
+                                <strong>Products Count:</strong> <t t-esc="state.productsCount"/>
+                            </p>
+                            <p class="card-text">
+                                <strong>Last Updated:</strong> <t t-esc="state.lastUpdated"/>
+                            </p>
+                            <button class="btn btn-primary" t-on-click="incrementProducts">
+                                Add Product
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="feature_4k" model="electronics.feature"><field name="name">4K Display</field></record>
+        <record id="feature_bluetooth" model="electronics.feature"><field name="name">Bluetooth</field></record>
+        <record id="feature_wifi" model="electronics.feature"><field name="name">WiFi</field></record>
+        <record id="feature_touch" model="electronics.feature"><field name="name">Touchscreen</field></record>
+        <record id="feature_5g" model="electronics.feature"><field name="name">5G</field></record>
+        <record id="feature_battery" model="electronics.feature"><field name="name">Long Battery</field></record>
+        <record id="feature_waterproof" model="electronics.feature"><field name="name">Waterproof</field></record>
+        <record id="feature_noise_cancel" model="electronics.feature"><field name="name">Noise Cancelling</field></record>
+        <record id="feature_smart" model="electronics.feature"><field name="name">Smart</field></record>
+        <record id="feature_hdr" model="electronics.feature"><field name="name">HDR</field></record>
+        <record id="feature_fast_charge" model="electronics.feature"><field name="name">Fast Charging</field></record>
+        <record id="feature_wireless_charge" model="electronics.feature"><field name="name">Wireless Charging</field></record>
+        <record id="feature_face_id" model="electronics.feature"><field name="name">Face Recognition</field></record>
+    </data>
+</odoo>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="brand_samsung" model="electronics.brand"><field name="name">Samsung</field></record>
+        <record id="brand_apple" model="electronics.brand"><field name="name">Apple</field></record>
+        <record id="brand_sony" model="electronics.brand"><field name="name">Sony</field></record>
+        <record id="brand_lg" model="electronics.brand"><field name="name">LG</field></record>
+        <record id="brand_dell" model="electronics.brand"><field name="name">Dell</field></record>
+        <record id="brand_hp" model="electronics.brand"><field name="name">HP</field></record>
+        <record id="brand_lenovo" model="electronics.brand"><field name="name">Lenovo</field></record>
+        <record id="brand_asus" model="electronics.brand"><field name="name">Asus</field></record>
+        <record id="brand_acer" model="electronics.brand"><field name="name">Acer</field></record>
+        <record id="brand_microsoft" model="electronics.brand"><field name="name">Microsoft</field></record>
+        <record id="brand_huawei" model="electronics.brand"><field name="name">Huawei</field></record>
+        <record id="brand_xiaomi" model="electronics.brand"><field name="name">Xiaomi</field></record>
+        <record id="brand_bose" model="electronics.brand"><field name="name">Bose</field></record>
+        <record id="brand_jbl" model="electronics.brand"><field name="name">JBL</field></record>
+        <record id="brand_canon" model="electronics.brand"><field name="name">Canon</field></record>
+        <record id="brand_nikon" model="electronics.brand"><field name="name">Nikon</field></record>
+        <record id="brand_panasonic" model="electronics.brand"><field name="name">Panasonic</field></record>
+        <record id="brand_philips" model="electronics.brand"><field name="name">Philips</field></record>
+    </data>
+</odoo>

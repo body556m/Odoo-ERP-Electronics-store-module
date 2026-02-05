@@ -1,0 +1,1500 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* electro_store
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-04 11:49+0000\n"
+"PO-Revision-Date: 2026-02-04 11:49+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Customer:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Expiration:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Order Date:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Salesperson:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Status:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Taxes:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Terms and Conditions:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Total:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "<strong>Untaxed Amount:</strong>"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_49
+msgid "Acer Product 50"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_needaction
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+msgid "Action Needed:"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Actions"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_ids
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_exception_decoration
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_state
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_type_icon
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/electro_statistics/electro_statistics.xml:0
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Add Product"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_21
+msgid "Apple Product 22"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_3
+msgid "Apple Product 4"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_41
+msgid "Apple Product 42"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_8
+msgid "Apple Product 9"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.view_mass_discount_wizard_form
+msgid "Apply"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.act_window,name:electro_store.action_mass_discount_wizard
+#: model_terms:ir.ui.view,arch_db:electro_store.view_mass_discount_wizard_form
+msgid "Apply Discount"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+msgid "Associated Products"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_9
+msgid "Asus Product 10"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_24
+msgid "Asus Product 25"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_26
+msgid "Asus Product 27"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_50
+msgid "Asus Product 51"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_attachment_count
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: model:ir.model,name:electro_store.model_electronics_brand
+#: model:ir.model.fields,field_description:electro_store.field_product_product__brand_id
+#: model:ir.model.fields,field_description:electro_store.field_product_template__brand_id
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_form
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+#, python-format
+msgid "Brand"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.brand_pdf_report
+msgid "Brand Details"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+msgid "Brand Information"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__name
+msgid "Brand Name"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+msgid "Brand Name:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Brand:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.act_window,name:electro_store.action_electronics_brands
+#: model:ir.ui.menu,name:electro_store.menu_brands
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_search
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_tree
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_brand_tree
+msgid "Brands"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.view_mass_discount_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields.selection,name:electro_store.selection__electronics_maintenance__state__cancelled
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Cancelled"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Category:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+msgid "Completion Date:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.configuration_menu
+msgid "Configuration"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.actions.act_window,help:electro_store.action_electronics_product
+msgid "Create your first Electronics Product!"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__create_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__create_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__create_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__create_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__create_uid
+#: model:ir.model.fields,field_description:electro_store.field_mass_discount_wizard__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__create_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__create_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__create_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__create_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__create_date
+#: model:ir.model.fields,field_description:electro_store.field_mass_discount_wizard__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Currency:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.products_list_view
+msgid "Custom List View"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__customer_id
+msgid "Customer"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Customer:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_sales_customers
+msgid "Customers"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Delete"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_11
+msgid "Dell Product 12"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_17
+msgid "Dell Product 18"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_18
+msgid "Dell Product 19"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_25
+msgid "Dell Product 26"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_2
+msgid "Dell Product 3"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_37
+msgid "Dell Product 38"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_39
+msgid "Dell Product 40"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_42
+msgid "Dell Product 43"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_47
+msgid "Dell Product 48"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_53
+msgid "Dell Product 54"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__description
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+#: model_terms:ir.ui.view,arch_db:electro_store.view_electronics_maintenance_form
+msgid "Description"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_products
+msgid "Devices"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_mass_discount_wizard__discount_percentage
+msgid "Discount Percentage"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__display_name
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__display_name
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__display_name
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__display_name
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__display_name
+#: model:ir.model.fields,field_description:electro_store.field_mass_discount_wizard__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields.selection,name:electro_store.selection__electronics_maintenance__state__done
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Done"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Draft"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.client,name:electro_store.action_electro_statistics
+msgid "Electro Statistics"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Electro Store Franchise"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/electro_statistics/electro_statistics.xml:0
+#, python-format
+msgid "Electro Store Statistics"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model,name:electro_store.model_electronics_feature
+msgid "Electronics Feature"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model,name:electro_store.model_electro_service_order
+msgid "Electronics Maintenance Service Order"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model,name:electro_store.model_electronics_product_tag
+msgid "Electronics Product Tag"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.act_window,name:electro_store.action_electronics_product
+msgid "Electronics Products"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_template_form_view
+msgid "Electronics Specs"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.store_root_menu
+msgid "Electronics Store"
+msgstr ""
+
+#. module: electro_store
+#: model:res.groups,name:electro_store.group_electronics_salesman
+msgid "Electronics Store User"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Enter product name"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__finish_date
+msgid "Estimated Finish Date"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.server,name:electro_store.action_product_excel_export
+#: model:ir.actions.server,name:electro_store.action_purchase_order_excel_export
+#: model:ir.actions.server,name:electro_store.action_sale_order_excel_export
+msgid "Export to Excel"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_form
+msgid "Feature"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.feature_pdf_report
+msgid "Feature Details"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+msgid "Feature Information"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__name
+msgid "Feature Name"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+msgid "Feature Name:"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: model:ir.model.fields,field_description:electro_store.field_product_product__features_ids
+#: model:ir.model.fields,field_description:electro_store.field_product_template__features_ids
+#: model:ir.ui.menu,name:electro_store.menu_features
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_feature_tree
+#, python-format
+msgid "Features"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Features &amp; Tags"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_search
+msgid "Features Search"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Features:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Finish Date:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields.selection,name:electro_store.selection__electro_service_order__state__finished
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Finished"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_follower_ids
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_partner_ids
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__activity_type_icon
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_1
+msgid "HP Product 2"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_45
+msgid "HP Product 46"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_48
+msgid "HP Product 49"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_4
+msgid "HP Product 5"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__has_message
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__id
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__id
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__id
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__id
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__id
+#: model:ir.model.fields,field_description:electro_store.field_mass_discount_wizard__id
+msgid "ID"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_exception_icon
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__activity_exception_icon
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__message_needaction
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__message_has_error
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__message_has_sms_error
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__message_has_error
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields.selection,name:electro_store.selection__electro_service_order__state__in_progress
+#: model:ir.model.fields.selection,name:electro_store.selection__electronics_maintenance__state__in_progress
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_form
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "In Progress"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_is_follower
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_10
+msgid "LG Product 11"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_15
+msgid "LG Product 16"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_16
+msgid "LG Product 17"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_19
+msgid "LG Product 20"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_31
+msgid "LG Product 32"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_43
+msgid "LG Product 44"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_52
+msgid "LG Product 53"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__write_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__write_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__write_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__write_uid
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__write_uid
+#: model:ir.model.fields,field_description:electro_store.field_mass_discount_wizard__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__write_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__write_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__write_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__write_date
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__write_date
+#: model:ir.model.fields,field_description:electro_store.field_mass_discount_wizard__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/electro_statistics/electro_statistics.xml:0
+#, python-format
+msgid "Last Updated:"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_29
+msgid "Lenovo Product 30"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_34
+msgid "Lenovo Product 35"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_44
+msgid "Lenovo Product 45"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_template_form_view
+msgid "Maintenance"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_product_product__maintenance_count
+#: model:ir.model.fields,field_description:electro_store.field_product_template__maintenance_count
+msgid "Maintenance Count"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.maintenance_pdf_report
+#: model:ir.model,name:electro_store.model_electronics_maintenance
+#: model_terms:ir.ui.view,arch_db:electro_store.view_electronics_maintenance_form
+msgid "Maintenance Request"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+msgid "Maintenance Request -"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.act_window,name:electro_store.action_electronics_maintenance
+#: model:ir.ui.menu,name:electro_store.menu_maintenance
+#: model_terms:ir.ui.view,arch_db:electro_store.view_electronics_maintenance_tree
+msgid "Maintenance Requests"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model,name:electro_store.model_mass_discount_wizard
+msgid "Mass Discount Wizard"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_has_error
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_ids
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_0
+msgid "Microsoft Product 1"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_20
+msgid "Microsoft Product 21"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_28
+msgid "Microsoft Product 29"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_30
+msgid "Microsoft Product 31"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_35
+msgid "Microsoft Product 36"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_38
+msgid "Microsoft Product 39"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_51
+msgid "Microsoft Product 52"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_7
+msgid "Microsoft Product 8"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__my_activity_date_deadline
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Name"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields.selection,name:electro_store.selection__electro_service_order__state__new
+#: model:ir.model.fields.selection,name:electro_store.selection__electronics_maintenance__state__new
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "New"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_form
+msgid "New Order"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_date_deadline
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_summary
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_type_id
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/electronics_top_products/electronics_top_products.xml:0
+#, python-format
+msgid "No products found."
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Notes"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_needaction_counter
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+msgid "Number of Products:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_has_error_counter
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__message_needaction_counter
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__message_has_error_counter
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Order #"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Order Date:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Order Lines"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Order Number:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_sales_orders
+msgid "Orders"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Premium Electronics Management"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+#, python-format
+msgid "Price"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_form
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_brand_tree
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_feature_tree
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_tag_form
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_tag_tree
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_template_form_view
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_form
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_form
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_tree
+#: model_terms:ir.ui.view,arch_db:electro_store.view_electronics_maintenance_form
+#: model_terms:ir.ui.view,arch_db:electro_store.view_electronics_maintenance_tree
+msgid "Print PDF"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.product_template_print_pdf
+msgid "Print Product PDF"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__description
+msgid "Problem Description"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_form
+msgid "Problem Details"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model,name:electro_store.model_product_template
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__product_id
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Product"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__product_count
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__product_count
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__product_count
+msgid "Product Count"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.product_template_pdf_report
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Product Details"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.act_window,name:electro_store.action_electronics_features
+msgid "Product Features"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+#, python-format
+msgid "Product Name"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__product_name
+msgid "Product Name / Model"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Product Name:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__product_names
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__product_names
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__product_names
+msgid "Product Names"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_tag_form
+msgid "Product Tag"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+msgid "Product Tag Information"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_tag_tree
+msgid "Product Tags"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.act_window,name:electro_store.action_electronics_product_tag
+msgid "Product Tags List"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Product:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_brand__product_ids
+#: model:ir.model.fields,field_description:electro_store.field_electronics_feature__product_ids
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__product_ids
+#: model:ir.ui.menu,name:electro_store.product_menu
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_form
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_tag_form
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_form
+msgid "Products"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/electro_statistics/electro_statistics.xml:0
+#, python-format
+msgid "Products Count:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.client,name:electro_store.action_products_list_view
+msgid "Products List View"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+msgid "Products with this Feature"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.feature_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+msgid "Products:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.server,name:electro_store.action_report_purchaseorder_excel
+msgid "Purchase Excel Report"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model,name:electro_store.model_purchase_order
+msgid "Purchase Order"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_purchase_orders
+msgid "Purchase Orders"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_purchase_root
+msgid "Purchasing"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Quantity"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Quick Add Product"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/electro_statistics/electro_statistics.xml:0
+#, python-format
+msgid "Quick Stats"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Quotation #"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: model_terms:ir.ui.view,arch_db:electro_store.brand_pdf_template
+#, python-format
+msgid "Reference"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Reference Code"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Reference:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_tag_form
+msgid "Related Products"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_form
+msgid "Repairing Done"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__date
+msgid "Request Date"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+msgid "Request Date:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+msgid "Request Number:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__name
+#: model_terms:ir.ui.view,arch_db:electro_store.view_electronics_maintenance_form
+msgid "Request Title"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__activity_user_id
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__message_has_sms_error
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Sale Order"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.sale_order_pdf_report
+msgid "Sale Order PDF"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Sale Price:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_sales_order_root
+msgid "Sales"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model,name:electro_store.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_13
+msgid "Samsung Product 14"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_14
+msgid "Samsung Product 15"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_23
+msgid "Samsung Product 24"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_27
+msgid "Samsung Product 28"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Sent"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.service_order_pdf_report
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_form
+msgid "Service Order"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Service Order -"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.act_window,name:electro_store.electro_service_order_action
+#: model:ir.ui.menu,name:electro_store.menu_service_orders
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_tree
+msgid "Service Orders"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_form
+msgid "Service Ref. (e.g. SR-001)"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__name
+msgid "Service Reference"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_services_root
+msgid "Services"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_12
+msgid "Sony Product 13"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_22
+msgid "Sony Product 23"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_32
+msgid "Sony Product 33"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_33
+msgid "Sony Product 34"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_36
+msgid "Sony Product 37"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_40
+msgid "Sony Product 41"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_46
+msgid "Sony Product 47"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_54
+msgid "Sony Product 55"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_5
+msgid "Sony Product 6"
+msgstr ""
+
+#. module: electro_store
+#: model:product.template,name:electro_store.product_demo_6
+msgid "Sony Product 7"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__start_date
+msgid "Start Date"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__state
+msgid "State"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.electronics_product_template_form_view
+msgid "Statistics"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__state
+msgid "Status"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__activity_state
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.maintenance_pdf_template
+#: model_terms:ir.ui.view,arch_db:electro_store.service_order_pdf_template
+msgid "Status:"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Stock"
+msgstr ""
+
+#. module: electro_store
+#: model:res.groups,name:electro_store.group_electronics_manager
+msgid "Store Manager"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Subtotal"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "Supplier name"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.report,name:electro_store.tag_pdf_report
+msgid "Tag Details"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electronics_product_tag__name
+msgid "Tag Name"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+msgid "Tag Name:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.tag_pdf_template
+msgid "Tagged Products"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_product_product__tag_ids
+#: model:ir.model.fields,field_description:electro_store.field_product_template__tag_ids
+#: model:ir.ui.menu,name:electro_store.menu_tags
+msgid "Tags"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Tags:"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Taxes"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/electronics_top_products/electronics_top_products.xml:0
+#, python-format
+msgid "Top 5 Most Expensive Products"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.actions.client,name:electro_store.action_top_products
+msgid "Top 5 Products"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_top_products
+msgid "Top Products"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__activity_exception_decoration
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.sale_order_pdf_template
+msgid "Unit Price"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: model:ir.model.fields,field_description:electro_store.field_product_product__vendor_id
+#: model:ir.model.fields,field_description:electro_store.field_product_template__vendor_id
+#, python-format
+msgid "Vendor"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Vendor:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.ui.menu,name:electro_store.menu_purchase_vendors
+msgid "Vendors"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#: model:ir.model.fields,field_description:electro_store.field_product_product__warranty
+#: model:ir.model.fields,field_description:electro_store.field_product_template__warranty
+#, python-format
+msgid "Warranty"
+msgstr ""
+
+#. module: electro_store
+#: model_terms:ir.ui.view,arch_db:electro_store.product_template_pdf
+msgid "Warranty:"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,field_description:electro_store.field_electro_service_order__website_message_ids
+#: model:ir.model.fields,field_description:electro_store.field_electronics_maintenance__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: electro_store
+#: model:ir.model.fields,help:electro_store.field_electro_service_order__website_message_ids
+#: model:ir.model.fields,help:electro_store.field_electronics_maintenance__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "e.g., 2 Years"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "e.g., SKU-001"
+msgstr ""
+
+#. module: electro_store
+#. odoo-javascript
+#: code:addons/electro_store/static/src/components/listView/listView.xml:0
+#, python-format
+msgid "e.g., Samsung, Apple"
+msgstr ""

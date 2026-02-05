@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Hide Default PDF Reports from Print Menu -->
+    <record id="purchase.action_report_purchase_order" model="ir.actions.report">
+        <field name="binding_model_id" eval="False"/>
+    </record>
+
+    <!-- Add Excel Report to Purchase Order Print Menu -->
+    <record id="action_report_purchaseorder_excel" model="ir.actions.server">
+        <field name="name">Purchase Excel Report</field>
+        <field name="model_id" ref="purchase.model_purchase_order"/>
+        <field name="binding_model_id" ref="purchase.model_purchase_order"/>
+        <field name="binding_view_types">form</field>
+        <field name="binding_type">report</field>
+        <field name="state">code</field>
+        <field name="code">
+if records:
+    action = records.action_excel_purchase_report()
+        </field>
+    </record>
+
+    <!-- Add Excel Report to Tree View -->
+    <record id="action_purchase_order_excel_export" model="ir.actions.server">
+        <field name="name">Export to Excel</field>
+        <field name="model_id" ref="purchase.model_purchase_order"/>
+        <field name="binding_model_id" ref="purchase.model_purchase_order"/>
+        <field name="binding_view_types">list</field>
+        <field name="state">code</field>
+        <field name="code">
+if records:
+    action = records.action_excel_purchase_report()
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,1136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+
+    <record id="vendor_0" model="res.partner">
+        <field name="name">Best Buy</field>
+        <field name="supplier_rank">1</field>
+        <field name="email">contact@bestbuy.com</field>
+    </record>
+    <record id="vendor_1" model="res.partner">
+        <field name="name">Amazon</field>
+        <field name="supplier_rank">1</field>
+        <field name="email">contact@amazon.com</field>
+    </record>
+    <record id="vendor_2" model="res.partner">
+        <field name="name">Newegg</field>
+        <field name="supplier_rank">1</field>
+        <field name="email">contact@newegg.com</field>
+    </record>
+    <record id="vendor_3" model="res.partner">
+        <field name="name">Walmart</field>
+        <field name="supplier_rank">1</field>
+        <field name="email">contact@walmart.com</field>
+    </record>
+    <record id="vendor_4" model="res.partner">
+        <field name="name">Target</field>
+        <field name="supplier_rank">1</field>
+        <field name="email">contact@target.com</field>
+    </record>
+    <record id="product_demo_0" model="product.template">
+        <field name="name">Lenovo Product 1</field>
+        <field name="default_code">DEMO-001</field>
+        <field name="list_price">1176.14</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'), ref('feature_touch'), ref('feature_4k')] )]"/> 
+    </record>
+    <record id="product_demo_1" model="product.template">
+        <field name="name">Apple Product 2</field>
+        <field name="default_code">DEMO-002</field>
+        <field name="list_price">1406.7</field>
+        <field name="name">Mechanical Keyboard RGB</field>
+        <field name="list_price">89.99</field>
+        <field name="default_code">KB-RGB-001</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">2 Years</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch'), ref('feature_4k')])]"/>
+        <field name="tag_ids" eval="[(6, 0, [ref('tag_new_arrival'), ref('tag_new_arrival')])]"/>
+    </record>
+    <record id="product_demo_2" model="product.template">
+        <field name="name">Dell Product 3</field>
+        <field name="default_code">DEMO-003</field>
+        <field name="list_price">1602.15</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart'), ref('feature_battery'), ref('feature_bluetooth')] )]"/> 
+    </record>
+    <record id="product_demo_3" model="product.template">
+        <field name="name">HP Product 4</field>
+        <field name="default_code">DEMO-004</field>
+        <field name="list_price">1153.31</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'), ref('feature_touch')] )]"/> 
+    </record>
+    <record id="product_demo_4" model="product.template">
+        <field name="name">Apple Product 5</field>
+        <field name="default_code">DEMO-005</field>
+        <field name="list_price">1688.88</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'), ref('feature_hdr'), ref('feature_4k')] )]"/> 
+    </record>
+    <record id="product_demo_5" model="product.template">
+        <field name="name">Microsoft Product 6</field>
+        <field name="default_code">DEMO-006</field>
+        <field name="list_price">753.41</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g')] )]"/> 
+    </record>
+    <record id="product_demo_6" model="product.template">
+        <field name="name">Dell Product 7</field>
+        <field name="default_code">DEMO-007</field>
+        <field name="list_price">550.08</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_wifi')] )]"/> 
+    </record>
+    <record id="product_demo_7" model="product.template">
+        <field name="name">HP Product 8</field>
+        <field name="default_code">DEMO-008</field>
+        <field name="list_price">804.12</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof')] )]"/> 
+    </record>
+    <record id="product_demo_8" model="product.template">
+        <field name="name">Microsoft Product 9</field>
+        <field name="default_code">DEMO-009</field>
+        <field name="list_price">1886.24</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'), ref('feature_bluetooth')] )]"/> 
+    </record>
+    <record id="product_demo_9" model="product.template">
+        <field name="name">Acer Product 10</field>
+        <field name="default_code">DEMO-010</field>
+        <field name="list_price">821.01</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_acer"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'), ref('feature_bluetooth'), ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_10" model="product.template">
+        <field name="name">Asus Product 11</field>
+        <field name="default_code">DEMO-011</field>
+        <field name="list_price">1851.51</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch'), ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_11" model="product.template">
+        <field name="name">Apple Product 12</field>
+        <field name="default_code">DEMO-012</field>
+        <field name="list_price">713.84</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_wifi'), ref('feature_noise_cancel')] )]"/> 
+    </record>
+    <record id="product_demo_12" model="product.template">
+        <field name="name">Lenovo Product 13</field>
+        <field name="default_code">DEMO-013</field>
+        <field name="list_price">134.85</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth'), ref('feature_waterproof'), ref('feature_battery')] )]"/> 
+    </record>
+    <record id="product_demo_13" model="product.template">
+        <field name="name">Microsoft Product 14</field>
+        <field name="default_code">DEMO-014</field>
+        <field name="list_price">1516.56</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g'), ref('feature_smart'), ref('feature_noise_cancel')] )]"/> 
+    </record>
+    <record id="product_demo_14" model="product.template">
+        <field name="name">Dell Product 15</field>
+        <field name="default_code">DEMO-015</field>
+        <field name="list_price">1493.71</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery')] )]"/> 
+    </record>
+    <record id="product_demo_15" model="product.template">
+        <field name="name">Asus Product 16</field>
+        <field name="default_code">DEMO-016</field>
+        <field name="list_price">318.64</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g')] )]"/> 
+    </record>
+    <record id="product_demo_16" model="product.template">
+        <field name="name">Lenovo Product 17</field>
+        <field name="default_code">DEMO-017</field>
+        <field name="list_price">1801.32</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'), ref('feature_smart'), ref('feature_5g')] )]"/> 
+    </record>
+    <record id="product_demo_17" model="product.template">
+        <field name="name">Dell Product 18</field>
+        <field name="default_code">DEMO-018</field>
+        <field name="list_price">1179.75</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'), ref('feature_smart'), ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_18" model="product.template">
+        <field name="name">HP Product 19</field>
+        <field name="default_code">DEMO-019</field>
+        <field name="list_price">1582.11</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'), ref('feature_4k'), ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_19" model="product.template">
+        <field name="name">Dell Product 20</field>
+        <field name="default_code">DEMO-020</field>
+        <field name="list_price">991.66</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'), ref('feature_hdr'), ref('feature_bluetooth')] )]"/> 
+    </record>
+    <record id="product_demo_20" model="product.template">
+        <field name="name">Microsoft Product 21</field>
+        <field name="default_code">DEMO-021</field>
+        <field name="list_price">1043.35</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'), ref('feature_touch'), ref('feature_waterproof')] )]"/> 
+    </record>
+    <record id="product_demo_21" model="product.template">
+        <field name="name">Dell Product 22</field>
+        <field name="default_code">DEMO-022</field>
+        <field name="list_price">951.94</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_22" model="product.template">
+        <field name="name">Samsung Product 23</field>
+        <field name="default_code">DEMO-023</field>
+        <field name="list_price">244.0</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_23" model="product.template">
+        <field name="name">LG Product 24</field>
+        <field name="default_code">DEMO-024</field>
+        <field name="list_price">1367.56</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'), ref('feature_wifi'), ref('feature_battery')] )]"/> 
+    </record>
+    <record id="product_demo_24" model="product.template">
+        <field name="name">Samsung Product 25</field>
+        <field name="default_code">DEMO-025</field>
+        <field name="list_price">1435.23</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'), ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_25" model="product.template">
+        <field name="name">LG Product 26</field>
+        <field name="default_code">DEMO-026</field>
+        <field name="list_price">1017.69</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth')] )]"/> 
+    </record>
+    <record id="product_demo_26" model="product.template">
+        <field name="name">Asus Product 27</field>
+        <field name="default_code">DEMO-027</field>
+        <field name="list_price">386.96</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_27" model="product.template">
+        <field name="name">Lenovo Product 28</field>
+        <field name="default_code">DEMO-028</field>
+        <field name="list_price">1622.36</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery')] )]"/> 
+    </record>
+    <record id="product_demo_28" model="product.template">
+        <field name="name">Asus Product 29</field>
+        <field name="default_code">DEMO-029</field>
+        <field name="list_price">861.29</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_wifi')] )]"/> 
+    </record>
+    <record id="product_demo_29" model="product.template">
+        <field name="name">HP Product 30</field>
+        <field name="default_code">DEMO-030</field>
+        <field name="list_price">1680.5</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'), ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_30" model="product.template">
+        <field name="name">Lenovo Product 31</field>
+        <field name="default_code">DEMO-031</field>
+        <field name="list_price">1308.68</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'), ref('feature_noise_cancel')] )]"/> 
+    </record>
+    <record id="product_demo_31" model="product.template">
+        <field name="name">Microsoft Product 32</field>
+        <field name="default_code">DEMO-032</field>
+        <field name="list_price">359.55</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g')] )]"/> 
+    </record>
+    <record id="product_demo_32" model="product.template">
+        <field name="name">Microsoft Product 33</field>
+        <field name="default_code">DEMO-033</field>
+        <field name="list_price">543.66</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch')] )]"/> 
+    </record>
+    <record id="product_demo_33" model="product.template">
+        <field name="name">Asus Product 34</field>
+        <field name="default_code">DEMO-034</field>
+        <field name="list_price">716.0</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'), ref('feature_battery'), ref('feature_touch')] )]"/> 
+    </record>
+    <record id="product_demo_34" model="product.template">
+        <field name="name">Lenovo Product 35</field>
+        <field name="default_code">DEMO-035</field>
+        <field name="list_price">785.19</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'), ref('feature_touch'), ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_35" model="product.template">
+        <field name="name">Microsoft Product 36</field>
+        <field name="default_code">DEMO-036</field>
+        <field name="list_price">719.47</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_4"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'), ref('feature_4k'), ref('feature_touch')] )]"/> 
+    </record>
+    <record id="product_demo_36" model="product.template">
+        <field name="name">Samsung Product 37</field>
+        <field name="default_code">DEMO-037</field>
+        <field name="list_price">1952.53</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch')] )]"/> 
+    </record>
+    <record id="product_demo_37" model="product.template">
+        <field name="name">Acer Product 38</field>
+        <field name="default_code">DEMO-038</field>
+        <field name="list_price">1399.07</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_acer"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'), ref('feature_bluetooth'), ref('feature_waterproof')] )]"/> 
+    </record>
+    <record id="product_demo_38" model="product.template">
+        <field name="name">Samsung Product 39</field>
+        <field name="default_code">DEMO-039</field>
+        <field name="list_price">1722.8</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart'), ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_39" model="product.template">
+        <field name="name">Dell Product 40</field>
+        <field name="default_code">DEMO-040</field>
+        <field name="list_price">1774.18</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth'), ref('feature_waterproof'), ref('feature_5g')] )]"/> 
+    </record>
+    <record id="product_demo_40" model="product.template">
+        <field name="name">Acer Product 41</field>
+        <field name="default_code">DEMO-041</field>
+        <field name="list_price">70.7</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_acer"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g'), ref('feature_noise_cancel'), ref('feature_4k')] )]"/> 
+    </record>
+    <record id="product_demo_41" model="product.template">
+        <field name="name">HP Product 42</field>
+        <field name="default_code">DEMO-042</field>
+        <field name="list_price">1171.56</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g')] )]"/> 
+    </record>
+    <record id="product_demo_42" model="product.template">
+        <field name="name">Lenovo Product 43</field>
+        <field name="default_code">DEMO-043</field>
+        <field name="list_price">538.49</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart'), ref('feature_battery')] )]"/> 
+    </record>
+    <record id="product_demo_43" model="product.template">
+        <field name="name">LG Product 44</field>
+        <field name="default_code">DEMO-044</field>
+        <field name="list_price">1217.24</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g'), ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_44" model="product.template">
+        <field name="name">Apple Product 45</field>
+        <field name="default_code">DEMO-045</field>
+        <field name="list_price">1046.57</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart'), ref('feature_bluetooth')] )]"/> 
+    </record>
+    <record id="product_demo_45" model="product.template">
+        <field name="name">Samsung Product 46</field>
+        <field name="default_code">DEMO-046</field>
+        <field name="list_price">1050.83</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'), ref('feature_noise_cancel'), ref('feature_battery')] )]"/> 
+    </record>
+    <record id="product_demo_46" model="product.template">
+        <field name="name">Microsoft Product 47</field>
+        <field name="default_code">DEMO-047</field>
+        <field name="list_price">60.03</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_47" model="product.template">
+        <field name="name">Dell Product 48</field>
+        <field name="default_code">DEMO-048</field>
+        <field name="list_price">321.72</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="vendor_2"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'), ref('feature_noise_cancel'), ref('feature_wifi')] )]"/> 
+    </record>
+    <record id="product_demo_48" model="product.template">
+        <field name="name">Microsoft Product 49</field>
+        <field name="default_code">DEMO-049</field>
+        <field name="list_price">1691.0</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart'), ref('feature_touch')] )]"/> 
+    </record>
+    <record id="product_demo_49" model="product.template">
+        <field name="name">LG Product 50</field>
+        <field name="default_code">DEMO-050</field>
+        <field name="list_price">607.31</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'), ref('feature_hdr')] )]"/> 
+    </record>
+    <record id="product_demo_50" model="product.template">
+        <field name="name">LG Product 51</field>
+        <field name="default_code">DEMO-051</field>
+        <field name="list_price">320.96</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch')] )]"/> 
+    </record>
+    <record id="product_demo_51" model="product.template">
+        <field name="name">Lenovo Product 52</field>
+        <field name="default_code">DEMO-052</field>
+        <field name="list_price">1360.21</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="vendor_0"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g'), ref('feature_hdr'), ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_52" model="product.template">
+        <field name="name">Apple Product 53</field>
+        <field name="default_code">DEMO-053</field>
+        <field name="list_price">260.09</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k')] )]"/> 
+    </record>
+    <record id="product_demo_53" model="product.template">
+        <field name="name">Asus Product 54</field>
+        <field name="default_code">DEMO-054</field>
+        <field name="list_price">171.26</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart'), ref('feature_wifi')] )]"/> 
+    </record>
+    <record id="product_demo_54" model="product.template">
+        <field name="name">Asus Product 55</field>
+        <field name="default_code">DEMO-055</field>
+        <field name="list_price">1448.21</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'), ref('feature_waterproof'), ref('feature_smart')] )]"/> 
+    </record>
+    <record id="product_demo_0" model="product.template">
+        <field name="name">Microsoft Product 1</field>
+        <field name="default_code">DEMO-001</field>
+        <field name="list_price">536.97</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth'),ref('feature_waterproof')])]"/>
+    </record>
+    <record id="product_demo_1" model="product.template">
+        <field name="name">HP Product 2</field>
+        <field name="default_code">DEMO-002</field>
+        <field name="list_price">1520.88</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_2" model="product.template">
+        <field name="name">Dell Product 3</field>
+        <field name="default_code">DEMO-003</field>
+        <field name="list_price">562.1</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_noise_cancel')])]"/>
+    </record>
+    <record id="product_demo_3" model="product.template">
+        <field name="name">Apple Product 4</field>
+        <field name="default_code">DEMO-004</field>
+        <field name="list_price">752.85</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth'),ref('feature_battery')])]"/>
+    </record>
+    <record id="product_demo_4" model="product.template">
+        <field name="name">HP Product 5</field>
+        <field name="default_code">DEMO-005</field>
+        <field name="list_price">295.28</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="electro_store.vendor_4"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_4k'),ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_5" model="product.template">
+        <field name="name">Sony Product 6</field>
+        <field name="default_code">DEMO-006</field>
+        <field name="list_price">86.67</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth'),ref('feature_noise_cancel'),ref('feature_5g')])]"/>
+    </record>
+    <record id="product_demo_6" model="product.template">
+        <field name="name">Sony Product 7</field>
+        <field name="default_code">DEMO-007</field>
+        <field name="list_price">570.36</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_4"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g'),ref('feature_noise_cancel'),ref('feature_hdr')])]"/>
+    </record>
+    <record id="product_demo_7" model="product.template">
+        <field name="name">Microsoft Product 8</field>
+        <field name="default_code">DEMO-008</field>
+        <field name="list_price">99.71</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'),ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_8" model="product.template">
+        <field name="name">Apple Product 9</field>
+        <field name="default_code">DEMO-009</field>
+        <field name="list_price">1477.34</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'),ref('feature_waterproof')])]"/>
+    </record>
+    <record id="product_demo_9" model="product.template">
+        <field name="name">Asus Product 10</field>
+        <field name="default_code">DEMO-010</field>
+        <field name="list_price">188.66</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'),ref('feature_4k')])]"/>
+    </record>
+    <record id="product_demo_10" model="product.template">
+        <field name="name">LG Product 11</field>
+        <field name="default_code">DEMO-011</field>
+        <field name="list_price">377.66</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel')])]"/>
+    </record>
+    <record id="product_demo_11" model="product.template">
+        <field name="name">Dell Product 12</field>
+        <field name="default_code">DEMO-012</field>
+        <field name="list_price">1978.18</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart'),ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_12" model="product.template">
+        <field name="name">Sony Product 13</field>
+        <field name="default_code">DEMO-013</field>
+        <field name="list_price">1153.8</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart')])]"/>
+    </record>
+    <record id="product_demo_13" model="product.template">
+        <field name="name">Samsung Product 14</field>
+        <field name="default_code">DEMO-014</field>
+        <field name="list_price">1184.82</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_14" model="product.template">
+        <field name="name">Samsung Product 15</field>
+        <field name="default_code">DEMO-015</field>
+        <field name="list_price">955.27</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_noise_cancel'),ref('feature_smart')])]"/>
+    </record>
+    <record id="product_demo_15" model="product.template">
+        <field name="name">LG Product 16</field>
+        <field name="default_code">DEMO-016</field>
+        <field name="list_price">66.42</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'),ref('feature_battery'),ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_16" model="product.template">
+        <field name="name">LG Product 17</field>
+        <field name="default_code">DEMO-017</field>
+        <field name="list_price">144.77</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="electro_store.vendor_0"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'),ref('feature_hdr'),ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_17" model="product.template">
+        <field name="name">Dell Product 18</field>
+        <field name="default_code">DEMO-018</field>
+        <field name="list_price">915.41</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch'),ref('feature_wifi')])]"/>
+    </record>
+    <record id="product_demo_18" model="product.template">
+        <field name="name">Dell Product 19</field>
+        <field name="default_code">DEMO-019</field>
+        <field name="list_price">1067.35</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel')])]"/>
+    </record>
+    <record id="product_demo_19" model="product.template">
+        <field name="name">LG Product 20</field>
+        <field name="default_code">DEMO-020</field>
+        <field name="list_price">1992.92</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart')])]"/>
+    </record>
+    <record id="product_demo_20" model="product.template">
+        <field name="name">Microsoft Product 21</field>
+        <field name="default_code">DEMO-021</field>
+        <field name="list_price">231.69</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'),ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_21" model="product.template">
+        <field name="name">Apple Product 22</field>
+        <field name="default_code">DEMO-022</field>
+        <field name="list_price">1272.63</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="electro_store.vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'),ref('feature_smart'),ref('feature_5g')])]"/>
+    </record>
+    <record id="product_demo_22" model="product.template">
+        <field name="name">Sony Product 23</field>
+        <field name="default_code">DEMO-023</field>
+        <field name="list_price">489.04</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'),ref('feature_waterproof'),ref('feature_4k')])]"/>
+    </record>
+    <record id="product_demo_23" model="product.template">
+        <field name="name">Samsung Product 24</field>
+        <field name="default_code">DEMO-024</field>
+        <field name="list_price">1924.13</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_24" model="product.template">
+        <field name="name">Asus Product 25</field>
+        <field name="default_code">DEMO-025</field>
+        <field name="list_price">675.42</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_25" model="product.template">
+        <field name="name">Dell Product 26</field>
+        <field name="default_code">DEMO-026</field>
+        <field name="list_price">1027.52</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_4"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr')])]"/>
+    </record>
+    <record id="product_demo_26" model="product.template">
+        <field name="name">Asus Product 27</field>
+        <field name="default_code">DEMO-027</field>
+        <field name="list_price">1509.17</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth'),ref('feature_5g'),ref('feature_4k')])]"/>
+    </record>
+    <record id="product_demo_27" model="product.template">
+        <field name="name">Samsung Product 28</field>
+        <field name="default_code">DEMO-028</field>
+        <field name="list_price">653.01</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_samsung"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_bluetooth'),ref('feature_noise_cancel')])]"/>
+    </record>
+    <record id="product_demo_28" model="product.template">
+        <field name="name">Microsoft Product 29</field>
+        <field name="default_code">DEMO-029</field>
+        <field name="list_price">1256.4</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel'),ref('feature_hdr')])]"/>
+    </record>
+    <record id="product_demo_29" model="product.template">
+        <field name="name">Lenovo Product 30</field>
+        <field name="default_code">DEMO-030</field>
+        <field name="list_price">932.8</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery'),ref('feature_5g')])]"/>
+    </record>
+    <record id="product_demo_30" model="product.template">
+        <field name="name">Microsoft Product 31</field>
+        <field name="default_code">DEMO-031</field>
+        <field name="list_price">1558.05</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_noise_cancel')])]"/>
+    </record>
+    <record id="product_demo_31" model="product.template">
+        <field name="name">LG Product 32</field>
+        <field name="default_code">DEMO-032</field>
+        <field name="list_price">1322.45</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'),ref('feature_touch'),ref('feature_5g')])]"/>
+    </record>
+    <record id="product_demo_32" model="product.template">
+        <field name="name">Sony Product 33</field>
+        <field name="default_code">DEMO-033</field>
+        <field name="list_price">467.68</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_33" model="product.template">
+        <field name="name">Sony Product 34</field>
+        <field name="default_code">DEMO-034</field>
+        <field name="list_price">1360.51</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch'),ref('feature_hdr')])]"/>
+    </record>
+    <record id="product_demo_34" model="product.template">
+        <field name="name">Lenovo Product 35</field>
+        <field name="default_code">DEMO-035</field>
+        <field name="list_price">1177.29</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_35" model="product.template">
+        <field name="name">Microsoft Product 36</field>
+        <field name="default_code">DEMO-036</field>
+        <field name="list_price">831.93</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_touch')])]"/>
+    </record>
+    <record id="product_demo_36" model="product.template">
+        <field name="name">Sony Product 37</field>
+        <field name="default_code">DEMO-037</field>
+        <field name="list_price">1614.77</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_3"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_37" model="product.template">
+        <field name="name">Dell Product 38</field>
+        <field name="default_code">DEMO-038</field>
+        <field name="list_price">1667.3</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'),ref('feature_noise_cancel')])]"/>
+    </record>
+    <record id="product_demo_38" model="product.template">
+        <field name="name">Microsoft Product 39</field>
+        <field name="default_code">DEMO-039</field>
+        <field name="list_price">537.68</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_4"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_39" model="product.template">
+        <field name="name">Dell Product 40</field>
+        <field name="default_code">DEMO-040</field>
+        <field name="list_price">1941.31</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart')])]"/>
+    </record>
+    <record id="product_demo_40" model="product.template">
+        <field name="name">Sony Product 41</field>
+        <field name="default_code">DEMO-041</field>
+        <field name="list_price">530.33</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_0"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'),ref('feature_battery')])]"/>
+    </record>
+    <record id="product_demo_41" model="product.template">
+        <field name="name">Apple Product 42</field>
+        <field name="default_code">DEMO-042</field>
+        <field name="list_price">1063.94</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_apple"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_smart')])]"/>
+    </record>
+    <record id="product_demo_42" model="product.template">
+        <field name="name">Dell Product 43</field>
+        <field name="default_code">DEMO-043</field>
+        <field name="list_price">440.89</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_battery')])]"/>
+    </record>
+    <record id="product_demo_43" model="product.template">
+        <field name="name">LG Product 44</field>
+        <field name="default_code">DEMO-044</field>
+        <field name="list_price">1505.12</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_5g'),ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_44" model="product.template">
+        <field name="name">Lenovo Product 45</field>
+        <field name="default_code">DEMO-045</field>
+        <field name="list_price">137.47</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lenovo"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_battery'),ref('feature_smart')])]"/>
+    </record>
+    <record id="product_demo_45" model="product.template">
+        <field name="name">HP Product 46</field>
+        <field name="default_code">DEMO-046</field>
+        <field name="list_price">1228.48</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="electro_store.vendor_4"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k')])]"/>
+    </record>
+    <record id="product_demo_46" model="product.template">
+        <field name="name">Sony Product 47</field>
+        <field name="default_code">DEMO-047</field>
+        <field name="list_price">814.86</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_5g'),ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_47" model="product.template">
+        <field name="name">Dell Product 48</field>
+        <field name="default_code">DEMO-048</field>
+        <field name="list_price">880.38</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_4"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k'),ref('feature_noise_cancel'),ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_48" model="product.template">
+        <field name="name">HP Product 49</field>
+        <field name="default_code">DEMO-049</field>
+        <field name="list_price">1005.99</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_hp"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_waterproof'),ref('feature_bluetooth'),ref('feature_hdr')])]"/>
+    </record>
+    <record id="product_demo_49" model="product.template">
+        <field name="name">Acer Product 50</field>
+        <field name="default_code">DEMO-050</field>
+        <field name="list_price">1007.63</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_acer"/>
+        <field name="vendor_id" ref="electro_store.vendor_4"/>
+        <field name="warranty">1 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k')])]"/>
+    </record>
+    <record id="product_demo_50" model="product.template">
+        <field name="name">Asus Product 51</field>
+        <field name="default_code">DEMO-051</field>
+        <field name="list_price">1706.53</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_asus"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_hdr'),ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_51" model="product.template">
+        <field name="name">Microsoft Product 52</field>
+        <field name="default_code">DEMO-052</field>
+        <field name="list_price">1746.87</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_microsoft"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">2 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_wifi'),ref('feature_bluetooth')])]"/>
+    </record>
+    <record id="product_demo_52" model="product.template">
+        <field name="name">LG Product 53</field>
+        <field name="default_code">DEMO-053</field>
+        <field name="list_price">757.71</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_lg"/>
+        <field name="vendor_id" ref="electro_store.vendor_2"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_wifi'),ref('feature_battery')])]"/>
+    </record>
+    <record id="product_demo_53" model="product.template">
+        <field name="name">Dell Product 54</field>
+        <field name="default_code">DEMO-054</field>
+        <field name="list_price">601.36</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_dell"/>
+        <field name="vendor_id" ref="electro_store.vendor_1"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_5g'),ref('feature_smart'),ref('feature_hdr')])]"/>
+    </record>
+    <record id="product_demo_54" model="product.template">
+        <field name="name">Sony Product 55</field>
+        <field name="default_code">DEMO-055</field>
+        <field name="list_price">857.07</field>
+        <field name="detailed_type">product</field>
+        <field name="brand_id" ref="brand_sony"/>
+        <field name="vendor_id" ref="electro_store.vendor_0"/>
+        <field name="warranty">3 Year Warranty</field>
+        <field name="features_ids" eval="[(6, 0, [ref('feature_4k')])]"/>
+    </record>
+    </data>
+</odoo>

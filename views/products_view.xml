@@ -1,0 +1,83 @@
+<odoo>
+    <record id="electronics_product_template_form_view" model="ir.ui.view">
+        <field name="name">electronics.product.template.form.inherit</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_form_view"/>
+        <field name="arch" type="xml">
+            <header position="inside">
+                <button name="action_electro_statistics" string="Statistics" type="object" class="btn-secondary"/>
+                <button name="%(product_template_print_pdf)d" string="Print PDF" type="action" class="btn-primary"/>
+            </header>
+            
+            <div name="button_box" position="inside">
+                <button name="action_view_maintenance"
+                        type="object"
+                        class="oe_stat_button"
+                        icon="fa-wrench">
+                    <field name="maintenance_count" widget="statinfo" string="Maintenance"/>
+                </button>
+            </div>
+
+            <page name="general_information" position="after">
+                <page string="Electronics Specs">
+                    <group>
+                        <group>
+                            <field name="brand_id"/>
+                            <field name="warranty"/>
+                            <field name="vendor_id"/>
+                            <field name="currency_id" options="{'no_create': True}"/>
+                        </group>
+                        <group>
+                            <field name="features_ids" widget="many2many_tags"/>
+                            <field name="tag_ids" widget="many2many_tags"/>
+                        </group>
+                    </group>
+                </page>
+            </page>
+        </field>
+    </record>
+
+    <record id="electronics_product_template_tree_view" model="ir.ui.view">
+        <field name="name">electronics.product.template.tree.inherit</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_tree_view"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+                <field name="brand_id" optional="show"/>
+                <field name="warranty" optional="hide"/>
+            </field>
+            <field name="list_price" position="after">
+                <field name="currency_id" optional="show"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- Server Action for Excel Export from Tree View -->
+    <record id="action_product_excel_export" model="ir.actions.server">
+        <field name="name">Export to Excel</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">list</field>
+        <field name="state">code</field>
+        <field name="code">
+if records:
+    action = {
+        'type': 'ir.actions.act_url',
+        'url': '/electro_store/excel/products/%s' % (records.ids),
+        'target': 'new',
+    }
+        </field>
+    </record>
+
+    <record id="action_electronics_product" model="ir.actions.act_window">
+        <field name="name">Electronics Products</field>
+        <field name="res_model">product.template</field>
+        <field name="view_mode">tree,form,kanban</field>
+        <field name="context">{'default_detailed_type': 'product'}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first Electronics Product!
+            </p>
+        </field>
+    </record>
+</odoo>

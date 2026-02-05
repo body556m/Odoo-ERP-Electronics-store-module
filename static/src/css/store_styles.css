@@ -1,0 +1,6 @@
+.o_list_view table.o_list_table thead th {
+    background-color: #343a40;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}

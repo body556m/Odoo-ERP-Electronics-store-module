@@ -1,0 +1,8 @@
+.electro_list_view {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+.electro_list_view .card {
+    overflow: hidden;
+}

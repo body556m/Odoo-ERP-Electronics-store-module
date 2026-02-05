@@ -1,0 +1,137 @@
+<odoo>
+    <menuitem
+        id="store_root_menu"
+        name="Electronics Store"
+        web_icon="electro_store,static/description/icon.png"
+    />
+
+    <menuitem
+        id="product_menu"
+        name="Products"
+        parent="store_root_menu"
+        sequence="10"
+    />
+
+    <menuitem 
+        id="menu_products" 
+        name="Devices" 
+        parent="product_menu" 
+        action="action_electronics_product"
+        sequence="1"
+    />
+
+    <record id="action_top_products" model="ir.actions.client">
+        <field name="name">Top 5 Products</field>
+        <field name="tag">electro_store.top_products</field>
+    </record>
+
+    <menuitem 
+        id="menu_top_products"
+        name="Top Products"
+        parent="product_menu"
+        action="action_top_products"
+        sequence="3"
+    />
+    
+    <record id="action_products_list_view" model="ir.actions.client">
+        <field name="name">Products List View</field>
+        <field name="tag">electro_store.action_products_list_view</field>
+    </record>
+
+    <menuitem 
+        id="products_list_view" 
+        name="Custom List View" 
+        parent="product_menu" 
+        action="action_products_list_view" 
+        sequence="2"
+    />
+
+    <menuitem id="menu_sales_order_root"
+        name="Sales"
+        parent="store_root_menu"
+        sequence="20"
+    />
+    
+    <menuitem id="menu_sales_orders"
+        name="Orders"
+        parent="menu_sales_order_root"
+        action="sale.action_orders"
+        sequence="1"
+    />
+    
+    <menuitem id="menu_sales_customers"
+        name="Customers"
+        parent="menu_sales_order_root"
+        action="base.action_partner_customer_form"
+        sequence="2"
+    />
+    
+    <menuitem id="menu_purchase_root"
+        name="Purchasing"
+        parent="store_root_menu"
+        sequence="30"
+    />
+    
+    <menuitem id="menu_purchase_orders"
+        name="Purchase Orders"
+        parent="menu_purchase_root"
+        action="purchase.purchase_form_action"
+        sequence="1"
+    />
+    
+    <menuitem id="menu_purchase_vendors"
+        name="Vendors"
+        parent="menu_purchase_root"
+        action="account.res_partner_action_supplier"
+        sequence="2"
+    />
+
+    <menuitem id="menu_services_root"
+        name="Services"
+        parent="store_root_menu"
+        sequence="40"
+    />
+    
+    <menuitem id="menu_maintenance"
+        name="Maintenance Requests"
+        parent="menu_services_root"
+        action="action_electronics_maintenance"
+    />
+    
+    <menuitem id="menu_service_orders"
+        name="Service Orders"
+        parent="menu_services_root"
+        action="electro_service_order_action"
+    />
+
+    <menuitem
+        id="configuration_menu"
+        name="Configuration"
+        parent="store_root_menu"
+        sequence="100"
+    />
+    
+    <menuitem id="menu_brands"
+        name="Brands"
+        parent="configuration_menu"
+        action="action_electronics_brands"
+    />
+    
+    <menuitem id="menu_features"
+        name="Features"
+        parent="configuration_menu"
+        action="action_electronics_features"
+    />
+    
+    <menuitem id="menu_tags"
+        name="Tags"
+        parent="configuration_menu"
+        action="action_electronics_product_tag"
+    />
+
+    <record id="action_electro_statistics" model="ir.actions.client">
+        <field name="name">Electro Statistics</field>
+        <field name="tag">electro_store.electro_statistics</field>
+    </record>
+
+</odoo>

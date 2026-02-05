@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_brands,access_brands,model_electronics_brand,electro_store.group_electronics_salesman,1,1,1,1
+access_features,access_features,model_electronics_feature,electro_store.group_electronics_salesman,1,1,1,1
+access_product_tag,access_product_tag,model_electronics_product_tag,electro_store.group_electronics_salesman,1,1,1,1
+access_service_order,access_service_order,model_electro_service_order,electro_store.group_electronics_salesman,1,1,1,1
+access_mass_discount_wizard,mass.discount.wizard,model_mass_discount_wizard,electro_store.group_electronics_salesman,1,1,1,1
+access_maintenance_user,access_maintenance_user,model_electronics_maintenance,electro_store.group_electronics_salesman,1,1,1,0
+access_maintenance_manager,access_maintenance_manager,model_electronics_maintenance,electro_store.group_electronics_manager,1,1,1,1
