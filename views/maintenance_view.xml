@@ -35,6 +35,10 @@
                             <field name="product_id"/>
                             <field name="date"/>
                         </group>
+                        <group>
+                            <field name="completion_date"/>
+                            <field name="action_needed"/>
+                        </group>
                     </group>
                     <notebook>
                         <page string="Description">

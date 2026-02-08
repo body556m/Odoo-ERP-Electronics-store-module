@@ -9,6 +9,8 @@ class ElectroMaintenance(models.Model):
     product_id = fields.Many2one('product.template', string='Product', required=True, tracking=True)
     description = fields.Text(string='Description')
     date = fields.Date(string='Request Date', default=fields.Date.context_today)
+    action_needed = fields.Text(string='Action Needed')
+    completion_date = fields.Date(string='Completion Date')
     state = fields.Selection([
         ('new', 'New'),
         ('in_progress', 'In Progress'),

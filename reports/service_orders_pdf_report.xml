@@ -30,7 +30,7 @@
                                     </tr>
                                     <tr>
                                         <th>Product:</th>
-                                        <td><span t-field="order.product_id"/></td>
+                                        <td><span t-field="order.product_name"/></td>
                                     </tr>
                                 </table>
                             </div>
@@ -38,7 +38,7 @@
                                 <table class="table table-sm">
                                     <tr>
                                         <th width="40%">Order Date:</th>
-                                        <td><span t-field="order.order_date"/></td>
+                                        <td><span t-field="order.start_date"/></td>
                                     </tr>
                                     <tr>
                                         <th>Finish Date:</th>
@@ -56,10 +56,10 @@
                             </div>
                         </div>
 
-                        <div class="row mt-3" t-if="order.notes">
+                        <div class="row mt-3" t-if="order.description">
                             <div class="col-12">
                                 <h5>Notes</h5>
-                                <p><span t-field="order.notes"/></p>
+                                <p><span t-field="order.description"/></p>
                             </div>
                         </div>
                     </div>

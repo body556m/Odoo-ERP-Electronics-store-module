@@ -30,7 +30,7 @@
                                     </tr>
                                     <tr>
                                         <th>Request Date:</th>
-                                        <td><span t-field="maintenance.request_date"/></td>
+                                        <td><span t-field="maintenance.date"/></td>
                                     </tr>
                                 </table>
                             </div>
